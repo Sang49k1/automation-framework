@@ -1,0 +1,181 @@
+# 🚀 Java Automation Framework
+
+A lightweight automation framework built from scratch using Java, designed to handle task scheduling, execution, retries, and dynamic configuration.
+
+---
+
+## 📌 Overview
+
+This project demonstrates how to design and build a custom automation framework with:
+
+* Task scheduling
+* Retry mechanisms
+* Logging system
+* Config-driven execution
+* Dynamic task loading (reflection)
+* REST API for runtime control
+
+---
+
+## 🏗️ Architecture
+
+```
+Scheduler (Quartz)
+        ↓
+   Job Adapter
+        ↓
+    Executor (Retry + Logging)
+        ↓
+       Task
+```
+
+---
+
+## ⚙️ Features
+
+### ✅ Task Abstraction
+
+* Interface-based design (`BaseTask`)
+* Easy to plug in new tasks
+
+### ✅ Scheduler
+
+* Built with Quartz
+* Supports interval-based execution
+
+### ✅ Retry Mechanism
+
+* Configurable retry attempts
+* Exponential backoff strategy
+
+### ✅ Logging
+
+* Implemented using Logback
+* Console + file logging
+
+### ✅ Config-Driven
+
+* Tasks defined in `application.yml`
+* No need to modify code to add new tasks
+
+### ✅ Dynamic Task Loading
+
+* Uses Java Reflection
+* Fully extensible system
+
+### ✅ REST API Control
+
+* Start/Stop scheduler
+* List running jobs
+
+---
+
+## 📁 Project Structure
+
+```
+src/main/java/com/sangnt5/automation/
+
+├── core/
+│   ├── executor/
+│   ├── job/
+│   ├── scheduler/
+│   └── config/
+│
+├── tasks/
+│
+├── controller/
+│
+└── AutomationApplication.java
+```
+
+---
+
+## 🧪 Example Configuration
+
+```yaml
+tasks:
+  - class: com.sangnt5.automation.tasks.SampleTask
+    interval: 5
+```
+
+---
+
+## ▶️ How to Run
+
+### 1. Build project
+
+```bash
+mvn clean install
+```
+
+### 2. Run application
+
+```bash
+mvn spring-boot:run
+```
+
+---
+
+## 🔗 API Endpoints
+
+### Start Scheduler
+
+```
+POST /jobs/start
+```
+
+### Stop Scheduler
+
+```
+POST /jobs/stop
+```
+
+### List Jobs
+
+```
+GET /jobs
+```
+
+---
+
+## 💡 Design Decisions
+
+* Separated scheduling and execution logic for better modularity
+* Used adapter pattern to integrate Quartz with custom task system
+* Applied reflection to enable dynamic task loading
+* Implemented retry logic to handle transient failures
+
+---
+
+## ⚠️ Limitations
+
+* Reflection reduces compile-time safety
+* No distributed task execution (single-node only)
+* No UI dashboard (yet)
+
+---
+
+## 🚀 Future Improvements
+
+* Add distributed queue (Kafka / RabbitMQ)
+* Build monitoring dashboard
+* Add authentication for API
+* Support cron expressions
+
+---
+
+## 🧠 What I Learned
+
+* Designing extensible systems
+* Handling retries and failures
+* Integrating third-party schedulers
+* Applying reflection in real-world use cases
+
+---
+
+## 👨‍💻 Author
+
+* Your Name
+* GitHub: https://github.com/your-username
+
+---

@@ -1,0 +1,3 @@
+tasks:
+  - class: com.sangnt5.automation.tasks.SampleTask
+    interval: 5

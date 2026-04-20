@@ -1,0 +1,176 @@
+2026-04-19 00:48:05 [main] INFO  com.sangnt5.automation.TestLog - HELLO LOG
+2026-04-19 00:48:35 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-04-19 00:48:35 [main] INFO  org.quartz.simpl.SimpleThreadPool - Job execution threads will use class loader of thread: main
+2026-04-19 00:48:35 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-04-19 00:48:35 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-04-19 00:48:35 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-04-19 00:48:35 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'DefaultQuartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-04-19 00:48:35 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'DefaultQuartzScheduler' initialized from default resource file in Quartz package: 'quartz.properties'
+2026-04-19 00:48:35 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-04-19 00:48:35 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED started.
+2026-04-19 00:48:35 [DefaultQuartzScheduler_Worker-1] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Running task: SampleTask (attempt 1)
+2026-04-19 00:48:35 [DefaultQuartzScheduler_Worker-1] INFO  com.sangnt5.automation.tasks.SampleTask - Task chạy OK nè
+2026-04-19 00:48:35 [DefaultQuartzScheduler_Worker-1] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Task SUCCESS
+2026-04-19 00:48:40 [DefaultQuartzScheduler_Worker-2] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Running task: SampleTask (attempt 1)
+2026-04-19 00:48:40 [DefaultQuartzScheduler_Worker-2] INFO  com.sangnt5.automation.tasks.SampleTask - Task chạy OK nè
+2026-04-19 00:48:40 [DefaultQuartzScheduler_Worker-2] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Task SUCCESS
+2026-04-19 00:48:45 [DefaultQuartzScheduler_Worker-3] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Running task: SampleTask (attempt 1)
+2026-04-19 00:48:45 [DefaultQuartzScheduler_Worker-3] INFO  com.sangnt5.automation.tasks.SampleTask - Task chạy OK nè
+2026-04-19 00:48:45 [DefaultQuartzScheduler_Worker-3] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Task SUCCESS
+2026-04-19 00:48:50 [DefaultQuartzScheduler_Worker-4] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Running task: SampleTask (attempt 1)
+2026-04-19 00:48:50 [DefaultQuartzScheduler_Worker-4] INFO  com.sangnt5.automation.tasks.SampleTask - Task chạy OK nè
+2026-04-19 00:48:50 [DefaultQuartzScheduler_Worker-4] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Task SUCCESS
+2026-04-19 00:48:55 [DefaultQuartzScheduler_Worker-5] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Running task: SampleTask (attempt 1)
+2026-04-19 00:48:55 [DefaultQuartzScheduler_Worker-5] INFO  com.sangnt5.automation.tasks.SampleTask - Task chạy OK nè
+2026-04-19 00:48:55 [DefaultQuartzScheduler_Worker-5] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Task SUCCESS
+2026-04-19 00:49:00 [DefaultQuartzScheduler_Worker-6] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Running task: SampleTask (attempt 1)
+2026-04-19 00:49:00 [DefaultQuartzScheduler_Worker-6] INFO  com.sangnt5.automation.tasks.SampleTask - Task chạy OK nè
+2026-04-19 00:49:00 [DefaultQuartzScheduler_Worker-6] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Task SUCCESS
+2026-04-19 00:49:05 [DefaultQuartzScheduler_Worker-7] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Running task: SampleTask (attempt 1)
+2026-04-19 00:49:05 [DefaultQuartzScheduler_Worker-7] INFO  com.sangnt5.automation.tasks.SampleTask - Task chạy OK nè
+2026-04-19 00:49:05 [DefaultQuartzScheduler_Worker-7] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Task SUCCESS
+2026-04-19 00:52:04 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-04-19 00:52:04 [main] INFO  org.quartz.simpl.SimpleThreadPool - Job execution threads will use class loader of thread: main
+2026-04-19 00:52:04 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-04-19 00:52:04 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-04-19 00:52:04 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-04-19 00:52:04 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'DefaultQuartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-04-19 00:52:04 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'DefaultQuartzScheduler' initialized from default resource file in Quartz package: 'quartz.properties'
+2026-04-19 00:52:04 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-04-19 00:52:04 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED started.
+2026-04-19 00:52:04 [DefaultQuartzScheduler_Worker-1] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Running task: SampleTask (attempt 1)
+2026-04-19 00:52:04 [DefaultQuartzScheduler_Worker-1] INFO  com.sangnt5.automation.tasks.SampleTask - Task chạy OK nè
+2026-04-19 00:52:04 [DefaultQuartzScheduler_Worker-1] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Task SUCCESS
+2026-04-19 00:52:09 [DefaultQuartzScheduler_Worker-2] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Running task: SampleTask (attempt 1)
+2026-04-19 00:52:09 [DefaultQuartzScheduler_Worker-2] INFO  com.sangnt5.automation.tasks.SampleTask - Task chạy OK nè
+2026-04-19 00:52:09 [DefaultQuartzScheduler_Worker-2] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Task SUCCESS
+2026-04-19 00:52:14 [DefaultQuartzScheduler_Worker-3] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Running task: SampleTask (attempt 1)
+2026-04-19 00:52:14 [DefaultQuartzScheduler_Worker-3] INFO  com.sangnt5.automation.tasks.SampleTask - Task chạy OK nè
+2026-04-19 00:52:14 [DefaultQuartzScheduler_Worker-3] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Task SUCCESS
+2026-04-19 00:52:19 [DefaultQuartzScheduler_Worker-4] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Running task: SampleTask (attempt 1)
+2026-04-19 00:52:19 [DefaultQuartzScheduler_Worker-4] INFO  com.sangnt5.automation.tasks.SampleTask - Task chạy OK nè
+2026-04-19 00:52:19 [DefaultQuartzScheduler_Worker-4] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Task SUCCESS
+2026-04-19 00:52:24 [DefaultQuartzScheduler_Worker-5] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Running task: SampleTask (attempt 1)
+2026-04-19 00:52:24 [DefaultQuartzScheduler_Worker-5] INFO  com.sangnt5.automation.tasks.SampleTask - Task chạy OK nè
+2026-04-19 00:52:24 [DefaultQuartzScheduler_Worker-5] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Task SUCCESS
+2026-04-19 00:53:58 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-04-19 00:53:58 [main] INFO  org.quartz.simpl.SimpleThreadPool - Job execution threads will use class loader of thread: main
+2026-04-19 00:53:58 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-04-19 00:53:58 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-04-19 00:53:58 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-04-19 00:53:58 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'DefaultQuartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-04-19 00:53:58 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'DefaultQuartzScheduler' initialized from default resource file in Quartz package: 'quartz.properties'
+2026-04-19 00:53:58 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-04-19 00:53:58 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED started.
+2026-04-19 00:53:58 [DefaultQuartzScheduler_Worker-1] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Running task: SampleTask (attempt 1)
+2026-04-19 00:53:58 [DefaultQuartzScheduler_Worker-1] INFO  com.sangnt5.automation.tasks.SampleTask - Task chạy OK nè
+2026-04-19 00:53:58 [DefaultQuartzScheduler_Worker-1] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Task SUCCESS
+2026-04-19 00:54:03 [DefaultQuartzScheduler_Worker-2] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Running task: SampleTask (attempt 1)
+2026-04-19 00:54:03 [DefaultQuartzScheduler_Worker-2] INFO  com.sangnt5.automation.tasks.SampleTask - Task chạy OK nè
+2026-04-19 00:54:03 [DefaultQuartzScheduler_Worker-2] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Task SUCCESS
+2026-04-19 00:54:08 [DefaultQuartzScheduler_Worker-3] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Running task: SampleTask (attempt 1)
+2026-04-19 00:54:08 [DefaultQuartzScheduler_Worker-3] INFO  com.sangnt5.automation.tasks.SampleTask - Task chạy OK nè
+2026-04-19 00:54:08 [DefaultQuartzScheduler_Worker-3] INFO  com.sangnt5.automation.core.executor.TaskExecutor - Task SUCCESS
+2026-04-19 00:55:32 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-04-19 00:55:32 [main] INFO  org.quartz.simpl.SimpleThreadPool - Job execution threads will use class loader of thread: main
+2026-04-19 00:55:32 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-04-19 00:55:32 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-04-19 00:55:32 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-04-19 00:55:32 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'DefaultQuartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-04-19 00:55:32 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'DefaultQuartzScheduler' initialized from default resource file in Quartz package: 'quartz.properties'
+2026-04-19 00:55:32 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-04-19 00:55:32 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED started.
+2026-04-19 00:55:47 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutting down.
+2026-04-19 00:55:47 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED paused.
+2026-04-19 00:55:47 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-04-19 01:01:17 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-04-19 01:01:17 [main] INFO  org.quartz.simpl.SimpleThreadPool - Job execution threads will use class loader of thread: main
+2026-04-19 01:01:17 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-04-19 01:01:17 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-04-19 01:01:17 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-04-19 01:01:17 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'DefaultQuartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-04-19 01:01:17 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'DefaultQuartzScheduler' initialized from default resource file in Quartz package: 'quartz.properties'
+2026-04-19 01:01:17 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-04-19 01:01:17 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED started.
+2026-04-19 01:03:08 [main] INFO  com.sangnt5.automation.AutomationApplication - Starting AutomationApplication using Java 22.0.2 with PID 50859 (/Users/lap60611-local/automation-framework/target/classes started by lap60611-local in /Users/lap60611-local/automation-framework)
+2026-04-19 01:03:08 [main] INFO  com.sangnt5.automation.AutomationApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-19 01:03:08 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-19 01:03:08 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-04-19 01:03:08 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-19 01:03:08 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-04-19 01:03:08 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-19 01:03:08 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 690 ms
+2026-04-19 01:03:09 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-04-19 01:03:09 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2026-04-19 01:03:09 [main] INFO  com.sangnt5.automation.AutomationApplication - Started AutomationApplication in 1.223 seconds (process running for 1.565)
+2026-04-19 01:03:16 [http-nio-8080-exec-2] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-19 01:03:16 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-19 01:03:16 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-04-19 01:03:16 [http-nio-8080-exec-2] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-04-19 01:03:16 [http-nio-8080-exec-2] INFO  org.quartz.simpl.SimpleThreadPool - Job execution threads will use class loader of thread: http-nio-8080-exec-2
+2026-04-19 01:03:16 [http-nio-8080-exec-2] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-04-19 01:03:16 [http-nio-8080-exec-2] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-04-19 01:03:16 [http-nio-8080-exec-2] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-04-19 01:03:16 [http-nio-8080-exec-2] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'DefaultQuartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-04-19 01:03:16 [http-nio-8080-exec-2] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'DefaultQuartzScheduler' initialized from default resource file in Quartz package: 'quartz.properties'
+2026-04-19 01:03:16 [http-nio-8080-exec-2] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-04-19 01:03:16 [http-nio-8080-exec-2] INFO  org.quartz.core.QuartzScheduler - Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED started.
+2026-04-19 01:04:03 [http-nio-8080-exec-5] INFO  org.quartz.core.QuartzScheduler - Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED started.
+2026-04-20 13:39:12 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-04-20 13:39:12 [main] INFO  org.quartz.simpl.SimpleThreadPool - Job execution threads will use class loader of thread: main
+2026-04-20 13:39:12 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-04-20 13:39:12 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-04-20 13:39:12 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-04-20 13:39:12 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'DefaultQuartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-04-20 13:39:12 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'DefaultQuartzScheduler' initialized from default resource file in Quartz package: 'quartz.properties'
+2026-04-20 13:39:12 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-04-20 13:39:12 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler DefaultQuartzScheduler_$_NON_CLUSTERED started.
